@@ -170,4 +170,4 @@ El tablero de Power BI tiene dos páginas.
 
 ## Autora
 
-**Guadalupe Ledesma** · [LinkedIn](www.linkedin.com/in/guadalupe-denise-ledesma-077694259)
+**Guadalupe Ledesma** · [LinkedIn](https://www.linkedin.com/in/guadalupe-denise-ledesma-077694259)
