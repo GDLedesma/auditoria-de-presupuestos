@@ -21,7 +21,7 @@ Cada uno de esos presupuestos se recibe, se analiza y se responde igual que cual
 ## Estructura del repositorio
 
 ```
-auditoria-presupuestos-convenios/
+auditoria-de-presupuestos/
 ├── SQL/
 │   ├── Tablas_AP.sql       → creación de la base, tablas y carga de datos
 │   ├── Exploracion_AP.sql  → controles de calidad de datos
