@@ -58,7 +58,7 @@ La base tiene **8 tablas**. Las relaciones muchos a muchos se resolvieron con ta
 | Presupuestos | Presupuestos recibidos de los prestadores |
 | PresupuestoDetalle | Prácticas incluidas en cada presupuesto |
 
-![Modelo relacional](Diagrama/MR_AuditoriaPresupuestos.png)
+![Modelo relacional](Diagrama/MR_AuditoriaPresupuestos.drawio.png)
 
 ---
 
